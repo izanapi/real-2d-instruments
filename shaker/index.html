@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Two playable shakers with grain motion, rhythms and two-bar recording.">
+<title>real 2d shaker</title>
+<link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="shaker.css">
+<script type="module" src="shaker.js"></script>
+</head>
+<body class="shaker-page">
+<main class="instrument shaker">
+  <header><h1 aria-label="real 2d shaker"><canvas aria-hidden="true"></canvas></h1><button id="engine" class="toggle" aria-pressed="false">Start</button></header>
+  <div class="mixer">
+    <label>Master <input id="master" type="range" min="0" max="100" value="78"></label>
+    <label>Echo <input id="echo" type="range" min="0" max="100" value="0"></label>
+    <label>Hall <input id="hall" type="range" min="0" max="100" value="0"></label>
+    <button id="reroll" class="text-button">Reroll</button>
+  </div>
+  <div class="deck">
+  <section class="stage" aria-label="Shakers">
+    <canvas id="shaker-art" aria-hidden="true"></canvas>
+    <div class="shaker-labels">
+      <button class="shaker-select" data-track="0" aria-pressed="true">Shaker 1</button>
+      <button class="shaker-select" data-track="1" aria-pressed="false">Shaker 2</button>
+    </div>
+    <input class="volume one" id="level-0" type="range" orient="vertical" min="0" max="100" value="78" aria-label="Shaker 1 volume">
+    <input class="volume two" id="level-1" type="range" orient="vertical" min="0" max="100" value="78" aria-label="Shaker 2 volume">
+    <p class="status" id="status" role="status"></p>
+  </section>
+  <section class="shake-pads" aria-label="Shaker controls">
+    <button class="shake-pad" aria-label="Left shaker pad"><span></span></button>
+    <button class="shake-pad" aria-label="Right shaker pad"><span></span></button>
+  </section>
+  </div>
+  <div class="control-scroll" id="control-scroll" tabindex="0" aria-label="Sequencer and shaker settings">
+    <section class="sequencing" aria-label="Recording and rhythm">
+      <div class="recording">
+        <div class="record-row">
+          <button id="record" class="text-button" aria-pressed="false">REC · 2 Bars</button>
+          <button id="loop" class="text-button" disabled>Loop</button>
+          <button id="clear" class="text-button" disabled>Clear</button>
+        </div>
+        <label class="bpm-row"><span id="tempo">BPM 92</span><input id="bpm" type="range" min="40" max="200" step="1" aria-label="BPM"></label>
+      </div>
+      <div class="rhythm-block">
+        <div class="rhythm-heading"><span id="rhythm-title">Auto Shake</span><button id="rhythm-off" class="text-button" aria-pressed="true">Off</button></div>
+        <div id="rhythm-groups" class="rhythm-groups" aria-label="Rhythm groups"></div>
+        <div id="rhythm-options" class="choice-grid" aria-label="Rhythms"></div>
+      </div>
+    </section>
+    <section id="settings-panel" class="settings" aria-label="Shaker settings"></section>
+    <details class="privacy">
+      <summary>Privacy Policy</summary>
+      <p>Sound, controls, sensor input and two-bar recordings are processed on this device. The instrument uses no microphone. Settings are stored in this browser. Device Motion is optional and may require permission.</p>
+    </details>
+  </div>
+</main>
+</body>
+</html>

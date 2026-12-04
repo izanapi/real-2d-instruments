@@ -1,0 +1,26 @@
+.pads{height:clamp(88px, 25dvh, 202px);flex:none;display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(8px,3vw,16px);margin:0 0 8px}
+.bank{min-width:0;display:grid;grid-auto-rows:minmax(0,1fr);gap:4px;grid-template-columns:1fr 1fr 1.2fr}
+.bank.right{grid-template-columns:1.2fr 1fr 1fr;--hand:var(--blue);--rest:#e6effc}
+.bank.left{--hand:var(--ink);--rest:#e9ebef}
+.pad{font:600 clamp(.61rem,2.6vw,.8rem) ui-monospace,monospace;line-height:1.12;padding:2px;min-height:0;color:var(--hand);border:1px solid var(--line);background:var(--pale);border-radius:6px;overflow-wrap:normal;touch-action:none}
+.pad.home{grid-row:1/span 2;background:var(--rest);border-color:var(--hand)}
+.pad.aimed{background:var(--rest);border-color:var(--hand)}
+.pad.held{background:var(--hand);border-color:var(--hand);color:white}
+#cue{position:absolute;bottom:5px;right:0;white-space:pre;border-radius:4px;background:var(--pale);color:var(--muted);font:600 .8rem ui-monospace,monospace;padding:4px 7px;pointer-events:none}
+#cue.fill{background:#fff0e7;color:var(--orange)}
+.steps{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:2px}
+.step{min-width:0;min-height:0;height:clamp(20px,4.4dvh,34px);padding:0;background:#edf0f4;position:relative}
+.step.beat{background:#f6e4da}
+.step.on{background:var(--ink)}
+.step.beat.on{background:var(--orange)}
+.step.muted{background:#f1f2f5}
+.step.muted.on{background:#a7aab0}
+.step.playhead::after{content:"";position:absolute;inset:auto 0 0;height:3px;background:var(--blue)}
+.step.muted.playhead::after{background:var(--muted)}
+#assign{border-color:transparent}
+#assign[aria-pressed="true"]{border-color:var(--blue)}
+.stage.assigning canvas{cursor:crosshair}
+@media(max-height:660px){.pads{height:clamp(78px,25dvh,158px)}}
+@media(max-width:360px){.instrument{padding-left:9px;padding-right:9px}.pad{font-size:.59rem}.transport-row{gap:4px}.toggle{padding-inline:6px}}
+.kit-picker{display:flex;align-items:center;gap:2px;font-size:.875rem;color:var(--muted)}
+.kit-picker select{color:var(--ink);padding-left:5px}

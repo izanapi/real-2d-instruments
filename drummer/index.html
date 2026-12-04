@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Play a two-handed drum kit with flicks, a kick sequencer and fill practice.">
+<title>real 2d drummer</title>
+<link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="drummer.css">
+<script type="module" src="drummer.js"></script>
+</head>
+<body>
+<main class="instrument">
+  <header><h1 aria-label="real 2d drummer"><canvas aria-hidden="true"></canvas></h1></header>
+  <section class="stage" aria-label="Drum kit">
+    <canvas id="kit-art" aria-hidden="true"></canvas>
+    <div class="tools">
+      <label class="kit-picker">Kit <select class="select" id="kit" aria-label="Kit"></select></label>
+      <button class="toggle" id="assign" aria-pressed="false">Assign</button>
+    </div>
+    <p class="status" id="status" role="status"></p>
+    <div id="cue" aria-live="off" hidden></div>
+  </section>
+  <section class="pads" id="pads" aria-label="Drum pads"></section>
+  <section class="transport" aria-label="Kick sequencer">
+    <div class="transport-row tempo-row">
+      <strong>Kick</strong><div class="spacer"></div>
+      <button class="tempo-adjust" id="tempo-down" aria-label="Decrease tempo">−</button>
+      <button class="tempo-value" id="tempo" aria-label="Tempo"></button>
+      <button class="tempo-adjust" id="tempo-up" aria-label="Increase tempo">+</button>
+      <button class="toggle" id="click" aria-pressed="false">Click</button>
+    </div>
+    <div class="steps" id="steps"></div>
+    <div class="transport-row">
+      <button class="play" id="play" aria-label="Play beat" aria-pressed="false"></button>
+      <button class="toggle" id="practice" aria-pressed="false">Fill Practice</button>
+      <div class="spacer"></div>
+      <select class="select" id="groove" aria-label="Groove"></select>
+    </div>
+  </section>
+</main>
+</body>
+</html>

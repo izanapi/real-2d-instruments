@@ -1,0 +1,50 @@
+Virtuosity Drums by Versilian Studios and Karoryfer Samples, performed by Austin McMahon.
+Recorded at Virtuosity Musical Instruments, Boston. CC0 1.0 Universal.
+https://versilian-studios.com/virtuosity-drums/
+https://creativecommons.org/publicdomain/zero/1.0/
+https://github.com/sfzinstruments/virtuosity_drums/tree/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc
+
+Selected hits are trimmed, converted to 48 kHz mono, gain matched within velocity layers, and given a shorter, damped decay.
+
+acoustic-kick-0: Samples/kickmic/kick/kickmic_kick_snon_vl1_rr1.flac
+acoustic-kick-1: Samples/kickmic/kick/kickmic_kick_snon_vl1_rr2.flac
+acoustic-kick-2: Samples/kickmic/kick/kickmic_kick_snon_vl2_rr1.flac
+acoustic-kick-3: Samples/kickmic/kick/kickmic_kick_snon_vl2_rr2.flac
+acoustic-kick-4: Samples/kickmic/kick/kickmic_kick_snon_vl4_rr1.flac
+acoustic-kick-5: Samples/kickmic/kick/kickmic_kick_snon_vl4_rr2.flac
+acoustic-snare-0: Samples/snaremic/snare/snaremic_snare_center_vl8.flac
+acoustic-snare-1: Samples/snaremic/snare/snaremic_snare_center_vl10.flac
+acoustic-snare-2: Samples/snaremic/snare/snaremic_snare_center_vl19.flac
+acoustic-snare-3: Samples/snaremic/snare/snaremic_snare_center_vl20.flac
+acoustic-snare-4: Samples/snaremic/snare/snaremic_snare_center_vl34.flac
+acoustic-snare-5: Samples/snaremic/snare/snaremic_snare_center_vl36.flac
+acoustic-highTom-0: Samples/mid/htom/mid_htom_center_vl3.flac
+acoustic-highTom-1: Samples/mid/htom/mid_htom_center_vl4.flac
+acoustic-highTom-2: Samples/mid/htom/mid_htom_center_vl8.flac
+acoustic-highTom-3: Samples/mid/htom/mid_htom_center_vl9.flac
+acoustic-highTom-4: Samples/mid/htom/mid_htom_center_vl15.flac
+acoustic-highTom-5: Samples/mid/htom/mid_htom_center_vl16.flac
+acoustic-lowTom-0: Samples/mid/ltom/mid_ltom_center_vl3.flac
+acoustic-lowTom-1: Samples/mid/ltom/mid_ltom_center_vl4.flac
+acoustic-lowTom-2: Samples/mid/ltom/mid_ltom_center_vl8.flac
+acoustic-lowTom-3: Samples/mid/ltom/mid_ltom_center_vl9.flac
+acoustic-lowTom-4: Samples/mid/ltom/mid_ltom_center_vl15.flac
+acoustic-lowTom-5: Samples/mid/ltom/mid_ltom_center_vl16.flac
+acoustic-hiHat-0: Samples/mid/hh/mid_hh_closed_vl1_rr1.flac
+acoustic-hiHat-1: Samples/mid/hh/mid_hh_closed_vl1_rr2.flac
+acoustic-hiHat-2: Samples/mid/hh/mid_hh_closed_vl2_rr1.flac
+acoustic-hiHat-3: Samples/mid/hh/mid_hh_closed_vl2_rr2.flac
+acoustic-hiHat-4: Samples/mid/hh/mid_hh_closed_vl4_rr1.flac
+acoustic-hiHat-5: Samples/mid/hh/mid_hh_closed_vl4_rr2.flac
+acoustic-crash-0: Samples/mid/crash/mid_crash_crash_vl1_rr1.flac
+acoustic-crash-1: Samples/mid/crash/mid_crash_crash_vl1_rr2.flac
+acoustic-crash-2: Samples/mid/crash/mid_crash_crash_vl2_rr1.flac
+acoustic-crash-3: Samples/mid/crash/mid_crash_crash_vl2_rr2.flac
+acoustic-crash-4: Samples/mid/crash/mid_crash_crash_vl3_rr1.flac
+acoustic-crash-5: Samples/mid/crash/mid_crash_crash_vl3_rr2.flac
+acoustic-ride-0: Samples/mid/ride/mid_ride_ride_vl1_rr1.flac
+acoustic-ride-1: Samples/mid/ride/mid_ride_ride_vl1_rr2.flac
+acoustic-ride-2: Samples/mid/ride/mid_ride_ride_vl2_rr1.flac
+acoustic-ride-3: Samples/mid/ride/mid_ride_ride_vl2_rr2.flac
+acoustic-ride-4: Samples/mid/ride/mid_ride_ride_vl3_rr1.flac
+acoustic-ride-5: Samples/mid/ride/mid_ride_ride_vl3_rr2.flac
